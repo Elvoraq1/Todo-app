@@ -65,7 +65,7 @@ export default function App() {
         boxShadow: "0 10px 30px rgba(0,0,0,0.4)"
       }}>
 
-        <h2 style={{ textAlign: "center" }}>My Tasks ✍️</h2>
+        <h2 style={{ textAlign: "center" }}>TC-Todo-app 🚀</h2>
 
         {/* Add task */}
         <div style={{ display: "flex", gap: "8px", marginTop: "10px" }}>
@@ -121,3 +121,6 @@ export default function App() {
     </div>
   )
 }
+
+
+
